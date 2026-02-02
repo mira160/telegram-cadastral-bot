@@ -1,0 +1,3 @@
+python-telegram-bot==20.7
+rosreestr2coord==5.3.0
+python-dotenv==1.0.0  # для работы с .env файлом локально
